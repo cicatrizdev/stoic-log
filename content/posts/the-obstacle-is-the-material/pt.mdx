@@ -1,0 +1,52 @@
+---
+title: 'O obstáculo é o material'
+description: 'Marco Aurélio e a restrição técnica: o legado, o limite de requisições e o teste que falha não bloqueiam o trabalho — viram matéria-prima dele.'
+date: '2026-12-13'
+tags: ['stoicism', 'legacy-code', 'practice']
+series: 'premeditatio-malorum'
+seriesOrder: 3
+draft: true
+---
+
+<Epigraph source="Marco Aurélio, Meditações, 5.20">
+  A mente converte e transforma todo obstáculo à sua ação em auxílio: o que
+  impedia a ação passa a fazê-la avançar, e o que bloqueava o caminho nos leva
+  adiante por ele.
+</Epigraph>
+
+A especificação dizia "tempo real". A API do parceiro dizia outra coisa: duas requisições por segundo, XML, documentação em PDF escaneado. Na primeira semana, a energia do time foi para onde vai a energia de todo time: reuniões para pedir ao parceiro que aumentasse o limite. Eu redigi dois desses e-mails. Eram educados, bem argumentados e completamente inúteis.
+
+Na segunda semana, sem resposta, alguém desenhou uma fila no quadro.
+
+## A frase inteira
+
+A passagem da epígrafe costuma circular encurtada, em versão de papel de parede de coworking: "o obstáculo é o caminho". A frase inteira é menos inspiradora e mais útil. Marco Aurélio está falando de gente — das pessoas que se colocam no caminho dos seus atos. Elas podem impedir a ação, admite ele. Não podem impedir a disposição, que age *com reserva* e sabe se converter.
+
+Reserva é o termo técnico. O estoico planejava com uma cláusula embutida: farei isso, *se nada impedir*. Não como desculpa prévia, mas como contrato honesto com a realidade. Quando o impedimento aparece, ele não é uma afronta ao plano — é o ramo do plano que já estava previsto. E aí a pergunta muda de *como tiro isso da frente?* para *o que dá para construir com isso?*
+
+Nesta trilha, o *premeditatio* já apareceu depois do desastre, no post-mortem, e antes dele, no kickoff. Aqui é o tempo do meio: o obstáculo já está na mesa e não vai sair.
+
+## O fogo que come o que cai nele
+
+No livro 4, Marco Aurélio tem uma imagem melhor que qualquer slide: a mente em bom estado faz da oposição o seu material, como o fogo forte, que se apodera do que lhe jogam em cima e sobe mais alto justamente com aquilo que apagaria uma chama pequena (4.1).
+
+Engenharia conhece isso por experiência, raramente por escolha. O limite de duas requisições por segundo obrigou a fila; a fila obrigou a idempotência; a idempotência obrigou alguém a pensar em reprocessamento — e o sistema que saiu dali aguentava a queda do parceiro sem que o cliente notasse. Ninguém teria desenhado aquilo com uma API generosa. Não haveria motivo.
+
+O mesmo vale em escala menor. O teste que fica vermelho às 17h de quinta e bloqueia o merge parece obstáculo. Às vezes é o único trecho do sistema que leu o fuso horário com atenção. O módulo legado que não aceita a abstração elegante às vezes está avisando que a abstração não era tão elegante assim.
+
+<Callout label="na prática">
+  Quando uma restrição aparecer — limite, legado, orçamento, teste vermelho —,
+  antes de abrir a negociação para removê-la, escreva no ticket duas linhas:
+  **o que ela me impede de fazer** e **o que ela me obriga a fazer melhor**.
+  Se a segunda linha ficar vazia, negocie. Se não ficar, você acabou de
+  ganhar um requisito de graça. E nas estimativas, a reserva estoica por
+  escrito: "se nada impedir", seguido do que, exatamente, poderia impedir.
+</Callout>
+
+## A frase não serve para usar nos outros
+
+A indústria descobriu a citação e a aplicou do jeito previsível: de cima para baixo. O time foi cortado pela metade? Oportunidade de foco. O prazo encolheu? O obstáculo é o caminho. Dita por quem fabricou o obstáculo, a frase deixa de ser filosofia e vira memorando.
+
+Marco Aurélio escreveu isso para si mesmo. A conversão é trabalho de quem está diante do impedimento, não argumento para produzir impedimentos. Ele governava um império e anotava como lidar com o que os outros lhe punham no caminho — não como pôr coisas no caminho dos outros e chamar isso de treino.
+
+O parceiro aumentou o limite um ano depois. Ninguém mexeu na fila.

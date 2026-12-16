@@ -1,0 +1,52 @@
+---
+title: 'The obstacle is the material'
+description: 'Marcus Aurelius and technical constraints: legacy, rate limits and the failing test do not block the work — they become its raw material.'
+date: '2026-12-13'
+tags: ['stoicism', 'legacy-code', 'practice']
+series: 'premeditatio-malorum'
+seriesOrder: 3
+draft: true
+---
+
+<Epigraph source="Marcus Aurelius, Meditations, 5.20">
+  The mind converts and changes every hindrance to its activity into an aid:
+  what impeded the action comes to advance it, and what blocked the road
+  carries us along it.
+</Epigraph>
+
+The spec said "real time". The partner's API said something else: two requests per second, XML, documentation in a scanned PDF. In the first week, the team's energy went where every team's energy goes: meetings to ask the partner to raise the limit. I wrote two of those emails. They were polite, well argued and completely useless.
+
+In the second week, with no reply, someone drew a queue on the whiteboard.
+
+## The whole sentence
+
+The passage in the epigraph usually circulates trimmed, in coworking-wallpaper form: "the obstacle is the way". The whole sentence is less inspiring and more useful. Marcus is talking about people — those who put themselves in the way of his actions. They can impede the action, he admits. They cannot impede the disposition, which acts *with reservation* and knows how to convert.
+
+Reservation is the technical term. The Stoic planned with a built-in clause: I will do this, *if nothing prevents me*. Not as an advance excuse, but as an honest contract with reality. When the impediment shows up, it is not an affront to the plan — it is the branch of the plan that was already foreseen. And the question changes from *how do I get this out of the way?* to *what can I build with it?*
+
+On this trail, the *premeditatio* has already appeared after the disaster, in the post-mortem, and before it, at the kickoff. This is the tense in between: the obstacle is already on the table, and it is not leaving.
+
+## The fire that eats what falls into it
+
+In book 4, Marcus has an image better than any slide: a mind in good order makes its material out of whatever opposes it, like a strong fire that seizes what is thrown on it and rises higher on the very thing that would have put out a small flame (4.1).
+
+Engineering knows this from experience, rarely from choice. The two-requests-per-second limit forced the queue; the queue forced idempotency; idempotency forced someone to think about reprocessing — and the system that came out of it survived the partner going down without customers noticing. Nobody would have designed that against a generous API. There would have been no reason to.
+
+The same holds at smaller scale. The test that turns red at 5pm on a Thursday and blocks the merge looks like an obstacle. Sometimes it is the only part of the system that read the time zone carefully. The legacy module that refuses the elegant abstraction is sometimes warning you the abstraction was not that elegant.
+
+<Callout label="in practice">
+  When a constraint shows up — a limit, legacy, budget, a red test — before
+  opening negotiations to remove it, write two lines in the ticket: **what it
+  stops me from doing** and **what it forces me to do better**. If the second
+  line stays empty, negotiate. If it does not, you just got a free
+  requirement. And in estimates, the Stoic reservation in writing: "if
+  nothing prevents it", followed by what, exactly, could prevent it.
+</Callout>
+
+## The sentence is not for using on others
+
+The industry found the quote and applied it in the predictable way: top down. The team was cut in half? An opportunity to focus. The deadline shrank? The obstacle is the way. Spoken by whoever manufactured the obstacle, the sentence stops being philosophy and becomes a memo.
+
+Marcus wrote it to himself. Conversion is the work of whoever faces the impediment, not an argument for producing impediments. He ran an empire and took notes on how to handle what others put in his way — not on how to put things in other people's way and call it training.
+
+The partner raised the limit a year later. Nobody touched the queue.
