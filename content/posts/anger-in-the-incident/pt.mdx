@@ -1,0 +1,53 @@
+---
+title: 'A raiva no incidente'
+description: 'Sêneca no canal de incidentes: a raiva não chega com o alerta — é um julgamento que você acrescenta a ele. E a demora se treina.'
+date: '2026-12-27'
+tags: ['stoicism', 'incidents', 'practice']
+series: 'askesis'
+seriesOrder: 3
+draft: true
+---
+
+<Epigraph source="Sêneca, Sobre a ira, 2.29">
+  O maior remédio para a ira é a demora. Peça isso a ela logo de início: não
+  para que perdoe, mas para que julgue. Se demorar, acaba.
+</Epigraph>
+
+Terça-feira, 10h12. O checkout devolve erro 500 há nove minutos. No canal de incidentes alguém cola um gráfico, alguém cola um hash de commit — com o nome do autor, por acaso —, e você, que ia escrever *"investigando"*, percebe que os dedos já digitaram outra coisa: *"quem mergeou isso sem teste?"*
+
+A mensagem ainda não foi enviada. O cursor pisca em cima dela como um botão de deploy.
+
+Para ser justo, ela não está errada. O commit não tinha teste. É exatamente isso que a torna perigosa.
+
+## A raiva não vem com o alerta
+
+Sêneca abre o segundo livro de *Sobre a ira* com uma pergunta que parece de seminário: a raiva nasce sozinha ou com o consentimento da mente? A resposta estoica tem dois tempos. O primeiro abalo é involuntário — o estômago que afunda quando o gráfico vira, o calor no rosto ao ler um nome no commit. Isso ainda não é raiva; é corpo, como o arrepio sob a água fria. Raiva é o que vem depois, quando a mente assina embaixo de duas frases: *não deviam ter feito isso* e *alguém precisa pagar*.
+
+Traduzindo para o canal: o alerta é o evento. *"Quem mergeou isso sem teste?"* é um commit seu, em cima do evento. Uma camada extra, sem review, empurrada direto para produção na hora em que todo mundo está olhando.
+
+A indústria tem ferramentas para essa camada e dá a elas nomes honestos. O comando que mostra quem escreveu cada linha se chama `blame`. A cultura de *ownership*, tão celebrada no all-hands, vira caça ao dono em dez minutos de outage. E o "só pra entender..." da liderança no canal raramente é para entender.
+
+## Ninguém aqui está sem culpa
+
+O antídoto de Sêneca não é calma de pôster. É memória. Para julgar com justiça, ele escreve, precisamos antes nos convencer de que nenhum de nós está sem culpa — é daí que vem a maior parte da indignação. A maioria das pessoas, nota ele, não se irrita com o erro, mas com quem errou.
+
+A pergunta que ele propõe é constrangedora de tão simples: *eu já cometi um erro desse tipo?* Você já mergeou sem teste. Talvez nesta sprint. O histórico do git lembra, mesmo que você não.
+
+Escrevo isso como autor de mais de um comentário de PR que estava tecnicamente certo e humanamente inútil. Ter razão nunca foi o problema. O problema era o tom de quem acha que nunca vai precisar da paciência alheia.
+
+## A demora é uma repetição
+
+No ensaio anterior desta trilha, as repetições eram de código. Estas são de temperamento. Sêneca não manda engolir a raiva — admite que o primeiro ímpeto é feroz demais para ser vencido de uma vez. Manda adiá-la, para que ela julgue antes de agir. No incidente, a demora custa zero: a mensagem raivosa nunca fez parte da correção.
+
+E à noite, a revisão. Sêneca conta que, apagada a lamparina, passava o dia inteiro em revista diante de si mesmo, sem esconder nada. Um dos itens do relatório parece tirado de um PR: *você repreendeu aquele homem com mais franqueza do que devia e, em vez de corrigi-lo, o ofendeu; daqui em diante, veja não só se o que diz é verdade, mas se quem ouve consegue suportar a verdade.* Code review, dois mil anos antes do GitHub.
+
+<Callout label="na prática">
+  Durante o incidente, o canal aceita fatos e próximos passos. Adjetivos
+  esperam o fim do incidente — se ainda existirem até lá. O comentário de PR
+  escrito com raiva vira rascunho e é relido depois do almoço com a pergunta
+  de Sêneca: **está certo e pode ser ouvido?** À noite, três linhas num
+  arquivo qualquer: onde a raiva me pediu assinatura hoje, se eu assinei e o
+  que eu teria escrito no lugar.
+</Callout>
+
+O checkout voltou em 23 minutos. A mensagem continua no rascunho, perfeitamente correta. É o melhor código que você não deployou na semana.

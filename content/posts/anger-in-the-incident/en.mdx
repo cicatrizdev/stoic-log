@@ -1,0 +1,53 @@
+---
+title: 'Anger in the incident channel'
+description: 'Seneca in the incident channel: anger does not arrive with the alert — it is a judgment you add on top of it. And delay can be trained.'
+date: '2026-12-27'
+tags: ['stoicism', 'incidents', 'practice']
+series: 'askesis'
+seriesOrder: 3
+draft: true
+---
+
+<Epigraph source="Seneca, On Anger, 2.29">
+  The greatest remedy for anger is delay. Ask this of it at the start: not
+  that it forgive, but that it judge. If it waits, it ends.
+</Epigraph>
+
+Tuesday, 10:12am. Checkout has been returning 500s for nine minutes. In the incident channel someone pastes a graph, someone pastes a commit hash — author's name included, as it happens — and you, about to type *"investigating"*, notice your fingers have already typed something else: *"who merged this without a test?"*
+
+The message has not been sent. The cursor blinks on it like a deploy button.
+
+To be fair, it is not wrong. The commit had no test. That is exactly what makes it dangerous.
+
+## Anger does not come with the alert
+
+Seneca opens the second book of *On Anger* with a question that sounds like a seminar exercise: does anger arise on its own, or with the mind's consent? The Stoic answer comes in two beats. The first jolt is involuntary — the stomach dropping as the graph turns, the heat in your face as you read a name in the commit. That is not anger yet; it is the body, like a shiver under cold water. Anger is what comes next, when the mind signs off on two sentences: *they should not have done this* and *someone has to pay*.
+
+Translated to the channel: the alert is the event. *"Who merged this without a test?"* is a commit of yours on top of the event. An extra layer, unreviewed, pushed straight to production at the exact moment everyone is watching.
+
+The industry has tooling for that layer and names it honestly. The command that shows who wrote each line is called `blame`. The culture of *ownership*, so celebrated at the all-hands, turns into a hunt for the owner within ten minutes of an outage. And leadership's "just trying to understand..." in the channel is rarely about understanding.
+
+## Nobody here is faultless
+
+Seneca's antidote is not poster calm. It is memory. To judge fairly, he writes, we must first convince ourselves that none of us is faultless — that is where most of our indignation comes from. Most people, he notes, are angry not with the error but with the one who erred.
+
+The question he proposes is embarrassingly simple: *have I ever made a mistake of this kind?* You have merged without a test. Maybe this sprint. Git history remembers, even if you do not.
+
+I write this as the author of more than one PR comment that was technically right and humanly useless. Being right was never the problem. The problem was the tone of someone who assumes he will never need anyone else's patience.
+
+## Delay is a rep
+
+In the earlier essay on this trail, the reps were code. These are temper. Seneca does not tell you to swallow anger — he admits its first impulse is too fierce to defeat all at once. He tells you to postpone it, so that it judges before it acts. In an incident, the delay costs nothing: the angry message was never part of the fix.
+
+And at night, the review. Seneca describes how, once the lamp was out, he would pass the whole day in review before himself, hiding nothing. One item in the report could have been lifted from a PR: *you rebuked that man more freely than you should have and, instead of correcting him, you offended him; from now on, look not only at whether what you say is true, but at whether the one who hears it can bear the truth.* Code review, two thousand years before GitHub.
+
+<Callout label="in practice">
+  During an incident, the channel takes facts and next steps. Adjectives wait
+  until the incident is over — if they still exist by then. A PR comment
+  written in anger becomes a draft and gets reread after lunch with Seneca's
+  question: **is it right, and can it be heard?** At night, three lines in
+  any file: where anger asked for my signature today, whether I signed, and
+  what I would have written instead.
+</Callout>
+
+Checkout came back in 23 minutes. The message is still in drafts, perfectly correct. It is the best code you did not deploy all week.

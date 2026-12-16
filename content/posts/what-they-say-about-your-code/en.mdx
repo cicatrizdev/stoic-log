@@ -1,0 +1,47 @@
+---
+title: 'What they say about your code'
+description: 'Epictetus in code review: the comment is theirs; the disturbance is yours. And not every opinion of your code comes from someone who will maintain it.'
+date: '2027-01-10'
+tags: ['stoicism', 'practice', 'career']
+series: 'dichotomy-of-control'
+seriesOrder: 3
+draft: true
+---
+
+<Epigraph source="Epictetus, Enchiridion, 5">
+  People are disturbed not by things, but by the opinions they hold about
+  things.
+</Epigraph>
+
+The PR has fourteen comments. The first is `nit: naming`. The sixth asks why you did not use the library the commenter adopted last month. The ninth comes from someone who arrived via a link in another channel, had never opened the repository, and does not use question marks: *"this won't scale."*
+
+Nobody defines *this*. Nobody defines *scale*. You spend the afternoon drafting the reply in your head — three paragraphs, one benchmark, one sarcastic line you know you should not send. The code has not changed by a single line.
+
+## The comment is theirs
+
+Epictetus opens chapter 5 of the *Enchiridion* with a sentence that fits in a profile bio and does not fit in a life: what disturbs us is not the thing but the opinion about the thing. *"This won't scale"* is text. Three words in a grey box. The weight comes in later, when you add what is not written: *he thinks I'm junior*, *the whole team read it*, *there goes the promotion cycle*.
+
+In the earlier essay on this trail, the impression came from the model — fluent and under no obligation to be right. Here it comes from people, which is harder, because people have titles. The division is the same. The comment is on the second list. What you do with it is on the first.
+
+The same chapter offers a three-step ladder that doubles as a review diagnostic. The uninstructed blame others for their own disturbance. Those beginning instruction blame themselves. The instructed blame neither. In the PR: the first step opens a forty-message thread about the reviewer being pedantic; the second rewrites the whole module at 2am and concludes it is all a fraud; the third reads the comment as data. Is it true? What does it change?
+
+## Who will maintain this
+
+Not every opinion weighs the same — and that does not contradict Epictetus. The dichotomy does not tell you to ignore people; it tells you to separate the argument from the disturbance. And arguments have provenance. Whoever will be paged by this code at 3am knows things you need to know. Whoever passed through the PR on the way to another meeting knows what they saw in a diff, with no context and no on-call.
+
+Review has become a stage. Comments count as "visibility" in performance reviews, `nit:` has become a ritual of attendance, and someone's code, screenshotted out of context, becomes a thread for an influencer who will never open the repository. None of that is about your code. It is about the stage.
+
+Epictetus has two dry answers for the passing commenter. The first: whoever speaks ill of you acts on what seems right *to them*, not to you; if they judged wrongly, they are the one deceived — *"it seemed so to him"* (chapter 42). The second is better: if someone tells you a person speaks ill of you, do not defend yourself; answer that he did not know your other faults, or he would have mentioned those too (chapter 33). For *"this won't scale"*, the equivalent would be: *"and you haven't even seen the payments module."*
+
+I have been the passing commenter. My *"this won't scale"* from years ago sits on a PR that scaled just fine, thank you.
+
+<Callout label="in practice">
+  Before replying to the comment that stung, split it into two columns:
+  **what is written** (verifiable) and **what you added** (what they meant,
+  who read it, what it says about you). Reply only to the first column. And
+  for each comment, one question: will the person who wrote it maintain
+  this? If yes, high weight and a five-minute conversation instead of a
+  thread. If not, weigh the argument, thank them, move on.
+</Callout>
+
+Six months later, the code is still in production, no incidents. The comment is still on the PR, unanswered. Each doing what it does best.

@@ -1,0 +1,47 @@
+---
+title: 'O que dizem do seu código'
+description: 'Epicteto no code review: o comentário é do outro; a perturbação é sua. E nem toda opinião sobre o código vem de quem vai mantê-lo.'
+date: '2027-01-10'
+tags: ['stoicism', 'practice', 'career']
+series: 'dichotomy-of-control'
+seriesOrder: 3
+draft: true
+---
+
+<Epigraph source="Epicteto, Encheirídion, 5">
+  Não são as coisas que perturbam as pessoas, mas as opiniões que elas têm
+  sobre as coisas.
+</Epigraph>
+
+O PR tem catorze comentários. O primeiro é `nit: nome`. O sexto pergunta por que você não usou a biblioteca que o autor do comentário adotou mês passado. O nono vem de alguém que chegou por um link em outro canal, nunca tinha aberto o repositório e não usa ponto de interrogação: *"isso não escala."*
+
+Ninguém define *isso*. Ninguém define *escalar*. Você passa a tarde redigindo a resposta de cabeça — três parágrafos, um benchmark, uma ironia que você sabe que não deveria mandar. O código não mudou uma linha.
+
+## O comentário é do outro
+
+Epicteto abre o capítulo 5 do *Encheirídion* com uma frase que cabe numa bio de perfil e não cabe na vida: o que nos perturba não é a coisa, é a opinião sobre a coisa. *"Isso não escala"* é texto. Três palavras numa caixa cinza. O peso entra depois, quando você acrescenta o que não está escrito: *ele acha que eu sou júnior*, *o time inteiro leu*, *lá se vai o ciclo de promoção*.
+
+No ensaio anterior desta trilha, a impressão vinha do modelo — fluente e sem dever de acertar. Aqui ela vem de gente, o que é mais difícil, porque gente tem cargo. A divisão continua a mesma. O comentário está na segunda lista. O que você faz com ele, na primeira.
+
+O mesmo capítulo traz uma escada de três degraus que serve de diagnóstico de review. Quem não tem instrução culpa os outros pelo próprio mal-estar. Quem começa a se instruir culpa a si mesmo. Quem está instruído não culpa nem os outros nem a si. No PR: o primeiro degrau abre uma discussão de quarenta mensagens sobre o revisor ser pedante; o segundo reescreve o módulo inteiro às duas da manhã e conclui ser uma fraude; o terceiro lê o comentário como dado. É verdade? Muda o quê?
+
+## Quem vai manter isso
+
+Nem toda opinião pesa igual — e isso não contradiz Epicteto. A dicotomia não manda ignorar os outros; manda separar o argumento da perturbação. E argumento tem procedência. Quem vai ser acordado por este código às três da manhã sabe coisas que você precisa saber. Quem passou pelo PR a caminho de outra reunião sabe o que viu num diff, sem contexto e sem plantão.
+
+O review virou palco. Comentário conta como "visibilidade" na avaliação de desempenho, o `nit:` virou ritual de presença, e o código de alguém, printado fora de contexto, vira thread de influenciador que nunca vai abrir o repositório. Nada disso é sobre o seu código. É sobre o palco.
+
+Epicteto tem duas respostas secas para o comentarista de passagem. A primeira: quem fala mal de você age segundo o que parece certo *a ele*, não a você; se julgou mal, o enganado é ele — *"pareceu assim a ele"* (capítulo 42). A segunda é melhor: se contarem que alguém fala mal de você, não se defenda; responda que ele não conhecia seus outros defeitos, senão teria citado esses também (capítulo 33). Para *"isso não escala"*, o equivalente seria: *"e você nem viu o módulo de pagamentos."*
+
+Já fui o comentarista de passagem. Meu *"isso não escala"* de anos atrás está num PR que escalou muito bem, obrigado.
+
+<Callout label="na prática">
+  Antes de responder o comentário que doeu, divida-o em duas colunas: **o que
+  está escrito** (verificável) e **o que você acrescentou** (o que ele quis
+  dizer, quem leu, o que isso diz de você). Responda só à primeira coluna. E,
+  para cada comentário, uma pergunta: quem escreveu vai manter isso? Se sim,
+  peso alto e uma conversa de cinco minutos em vez de um fio. Se não, pese o
+  argumento, agradeça, siga.
+</Callout>
+
+Seis meses depois, o código continua em produção, sem incidente. O comentário continua no PR, sem resposta. Cada um fazendo o que sabe fazer.
